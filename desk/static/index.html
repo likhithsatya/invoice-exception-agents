@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Invoice Exception Desk</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+<header><h1>Invoice Exception Desk</h1><span id="brain"></span></header>
+<main>
+  <nav aria-label="Invoices"><label>Show <select id="filter"><option value="open">open</option><option value="closed">closed</option><option value="all">all</option></select></label><div id="list"></div></nav>
+  <article id="case" aria-live="polite"><p class="dim">Choose an invoice.</p></article>
+</main>
+<script src="static/app.js"></script>
+</body>
+</html>

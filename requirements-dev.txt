@@ -1,0 +1,6 @@
+-r requirements.txt
+langchain-openai>=1.0,<2
+httpx>=0.27
+pytest>=8
+ruff>=0.6
+bandit>=1.7

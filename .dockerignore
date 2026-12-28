@@ -1,0 +1,8 @@
+.git
+.venv
+data
+models
+tests
+eval
+docs
+samples
